@@ -98,7 +98,7 @@ namespace SafetyMap.Core.Tests.Services
             var result = await _accountService.LoginAsync("testuser", "password");
 
             // Assert
-            Assert.That(result, Is.True);
+            Assert.That(result.Succeeded, Is.True);
         }
 
         [Test]
@@ -112,7 +112,7 @@ namespace SafetyMap.Core.Tests.Services
             var result = await _accountService.LoginAsync("testuser", "password");
 
             // Assert
-            Assert.That(result, Is.False);
+            Assert.That(result.Succeeded, Is.False);
         }
 
         [Test]
